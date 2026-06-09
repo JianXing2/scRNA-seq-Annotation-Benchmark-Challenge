@@ -1,0 +1,80 @@
+celltypist_label,hipc_celltype,cl_id,parent_class,is_terminal_hipc,notes
+Age-associated B cells,Memory B Cell,CL:0000787,B Cell,TRUE,Age-associated B cells are a memory B cell subtype
+Alveolar macrophages,Myeloid Cell,CL:0000763,Leukocyte,FALSE,No HIPC equivalent; mapped to parent myeloid class
+B cells,B Cell,CL:0000236,Lymphoid Cell,FALSE,
+B-cell lineage,B Cell,CL:0000236,Lymphoid Cell,FALSE,
+Basophil-mast cell progenitors,Granulocyte,CL:0000094,Myeloid Cell,FALSE,Progenitor; mapped to parent granulocyte class
+Basophils,Basophil,CL:0000767,Granulocyte,TRUE,
+CD4+ T cells,CD4 T Cell (ab),CL:0000624,T Cell,FALSE,
+CD4+ cytotoxic T cells,CD4 T Effector Memory,CL:0000905,CD4 T Cell (ab),TRUE,Closest terminal node; cytotoxic CD4 not in HIPC
+CD4-CD8- T cells,T Cell,CL:0000084,Lymphoid Cell,FALSE,Double-negative T cells; no HIPC terminal equivalent
+CD8+ NKT-like cells,NKT Cell,CL:0000814,T Cell,TRUE,NKT-like mapped to NKT Cell
+CD8+ T cells,CD8 T Cell (ab),CL:0000625,T Cell,FALSE,
+CD16+ NK cells,NK Cell,CL:0000623,Lymphoid Cell,TRUE,
+CD16- NK cells,NK Cell,CL:0000623,Lymphoid Cell,TRUE,
+Classical monocytes,Classical Monocyte,CL:0000860,Monocyte,TRUE,
+Common lymphoid progenitors,Lymphoid Cell,CL:0000542,Leukocyte,FALSE,Progenitor; mapped to lymphoid parent
+Common myeloid progenitors,Myeloid Cell,CL:0000763,Leukocyte,FALSE,Progenitor; mapped to myeloid parent
+Cycling B cells,B Cell,CL:0000236,Lymphoid Cell,FALSE,Cycling state; mapped to B Cell
+Cycling NK/T cells,Lymphoid Cell,CL:0000542,Leukocyte,FALSE,Cycling state; mixed lineage
+Cycling T cells,T Cell,CL:0000084,Lymphoid Cell,FALSE,Cycling state; mapped to T Cell
+DC precursors,DC,CL:0000451,Myeloid Cell,FALSE,Progenitor; mapped to DC parent
+Double-negative thymocytes,T Cell,CL:0000084,Lymphoid Cell,FALSE,Thymic precursor; no HIPC terminal equivalent
+Double-positive thymocytes,T Cell,CL:0000084,Lymphoid Cell,FALSE,Thymic precursor; no HIPC terminal equivalent
+Early lymphoid/T lymphoid progenitors,Lymphoid Cell,CL:0000542,Leukocyte,FALSE,Progenitor
+Early pro-B cells,B Cell,CL:0000236,Lymphoid Cell,FALSE,Progenitor B cell stage
+Effector memory CD4+ T cells,CD4 T Effector Memory,CL:0000905,CD4 T Cell (ab),TRUE,
+Effector memory CD8+ T cells,CD8 Cytotoxic / T Effector Memory,CL:0000909,CD8 T Cell (ab),TRUE,
+Erythroid cells,RBC,CL:0000232,Blood Cell,TRUE,
+Erythrocytes,RBC,CL:0000232,Blood Cell,TRUE,
+Follicular B cells,Naive B Cell,CL:0000788,B Cell,TRUE,Follicular B cells are mature naive B cells
+Follicular helper T cells,CD4 T Cell (ab),CL:0000624,T Cell,FALSE,Tfh not a terminal node in HIPC
+GMP,Myeloid Cell,CL:0000763,Leukocyte,FALSE,Granulocyte-monocyte progenitor
+Germinal center B cells,B Cell,CL:0000236,Lymphoid Cell,FALSE,GC B cells not in HIPC terminal nodes
+Granulocyte-monocyte progenitors,Myeloid Cell,CL:0000763,Leukocyte,FALSE,Progenitor
+Granulocyte/monocyte progenitors,Myeloid Cell,CL:0000763,Leukocyte,FALSE,Progenitor
+HSC/MPP,HSC,CL:0000037,Blood Cell,TRUE,
+HSCs,HSC,CL:0000037,Blood Cell,TRUE,
+ILC precursors,Lymphoid Cell,CL:0000542,Leukocyte,FALSE,ILC progenitor; no HIPC equivalent
+ILCs,Lymphoid Cell,CL:0000542,Leukocyte,FALSE,ILCs not in HIPC ontology
+ILC1s,Lymphoid Cell,CL:0000542,Leukocyte,FALSE,ILC subtypes not in HIPC
+ILC2s,Lymphoid Cell,CL:0000542,Leukocyte,FALSE,ILC subtypes not in HIPC
+ILC3s,Lymphoid Cell,CL:0000542,Leukocyte,FALSE,ILC subtypes not in HIPC
+Immature B cells,B Cell,CL:0000236,Lymphoid Cell,FALSE,Immature B cell stage
+Innate-like lymphocytes,Lymphoid Cell,CL:0000542,Leukocyte,FALSE,Broad category; no HIPC terminal equivalent
+Intermediate macrophages,Myeloid Cell,CL:0000763,Leukocyte,FALSE,No HIPC equivalent
+Lymph node macrophages,Myeloid Cell,CL:0000763,Leukocyte,FALSE,No HIPC equivalent
+MAIT cells,MAIT Cell,CL:0000940,T Cell,TRUE,
+MEP,Myeloid Cell,CL:0000763,Leukocyte,FALSE,Megakaryocyte-erythroid progenitor
+Macrophages,Myeloid Cell,CL:0000763,Leukocyte,FALSE,Macrophages not a terminal node in HIPC
+Marginal zone B cells,B Cell,CL:0000236,Lymphoid Cell,FALSE,MZ B cells not in HIPC terminal nodes
+Megakaryocyte progenitors,Blood Cell,CL:0000000,,FALSE,Progenitor of platelets
+Megakaryocyte-erythroid progenitors,Blood Cell,CL:0000000,,FALSE,Progenitor
+Megakaryocytes,Platelet,CL:0000233,Blood Cell,TRUE,Megakaryocytes are platelet precursors
+Memory B cells,Memory B Cell,CL:0000787,B Cell,TRUE,
+Monocyte-derived dendritic cells,DC,CL:0000451,Myeloid Cell,FALSE,MoDC not a terminal node in HIPC
+Monocytes,Monocyte,CL:0000576,Myeloid Cell,FALSE,
+Myelocytes,Granulocyte,CL:0000094,Myeloid Cell,FALSE,Myelocyte progenitor stage
+Naive B cells,Naive B Cell,CL:0000788,B Cell,TRUE,
+Naive CD4+ T cells,CD4 Naive / T Central Memory,CL:0000895,CD4 T Cell (ab),TRUE,
+Naive CD8+ T cells,CD8 Naive / T Central Memory,CL:0000900,CD8 T Cell (ab),TRUE,
+Neutrophil-myeloid progenitors,Granulocyte,CL:0000094,Myeloid Cell,FALSE,Progenitor
+Neutrophils,Neutrophil,CL:0000775,Granulocyte,TRUE,
+NK cells,NK Cell,CL:0000623,Lymphoid Cell,TRUE,
+NKT cells,NKT Cell,CL:0000814,T Cell,TRUE,
+Non-classical monocytes,Non-Classical Monocyte,CL:0000875,Monocyte,TRUE,
+Plasmablasts,Plasmablast,CL:0000980,Effector B,TRUE,
+Plasma cells,Plasma Cell,CL:0000786,Effector B,TRUE,
+Plasmacytoid DCs,Plasmacytoid DC,CL:0000784,DC,TRUE,
+Platelets,Platelet,CL:0000233,Blood Cell,TRUE,
+Pro-B cells,B Cell,CL:0000236,Lymphoid Cell,FALSE,Early B cell progenitor stage
+Regulatory T cells,Treg,CL:0000815,CD4 T Cell (ab),TRUE,
+T cells,T Cell,CL:0000084,Lymphoid Cell,FALSE,
+T helper cells,CD4 T Cell (ab),CL:0000624,T Cell,FALSE,
+Transitional B cells,B Cell,CL:0000236,Lymphoid Cell,FALSE,Transitional B cell stage
+Type 1 helper T cells,CD4 T Effector Memory,CL:0000905,CD4 T Cell (ab),TRUE,Th1 subset; closest HIPC terminal
+Type 2 helper T cells,CD4 T Effector Memory,CL:0000905,CD4 T Cell (ab),TRUE,Th2 subset; closest HIPC terminal
+Type 17 helper T cells,CD4 T Effector Memory,CL:0000905,CD4 T Cell (ab),TRUE,Th17 subset; closest HIPC terminal
+cDC1s,Conventional DC 1,CL:0002461,DC,TRUE,
+cDC2s,Conventional DC 2,CL:0002465,DC,TRUE,
+pDC precursors,Plasmacytoid DC,CL:0000784,DC,TRUE,pDC precursor mapped to pDC terminal node
