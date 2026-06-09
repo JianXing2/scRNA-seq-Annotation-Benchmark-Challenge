@@ -22,10 +22,8 @@ This repository provides the code and workflows used in the scRNA-seq Annotation
 - `anndata`
 - `pandas`, `numpy`
 
-## Usage
-
-\```bash
 # Clone the repository
+\```bash
 git clone https://github.com/JianXing2/scRNA-seq-Annotation-Benchmark-Challenge.git
 cd scRNA-seq-Annotation-Benchmark-Challenge
 \```
